@@ -1,0 +1,17 @@
+services:
+  - type: web
+    name: usta-shop
+    env: node
+    plan: free
+    buildCommand: cd frontend && npm install && npm run build
+    startCommand: node tools/telegram_product_bot.js
+    healthCheckPath: /bot-api/health
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: STORE_NAME
+        value: "UstaShop"
+      - key: TELEGRAM_BOT_TOKEN
+        sync: false
+      - key: BOT_USERNAME
+        sync: false

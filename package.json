@@ -1,0 +1,15 @@
+{
+  "name": "usta-shop",
+  "version": "1.0.0",
+  "description": "UstaShop — Asbob-uskuna va Qurilish Do‘koni Platformasi",
+  "main": "tools/telegram_product_bot.js",
+  "scripts": {
+    "start": "node tools/telegram_product_bot.js",
+    "bot": "node tools/telegram_product_bot.js",
+    "dev": "cd frontend && npm run dev",
+    "dev:all": "powershell -ExecutionPolicy Bypass -File start-local.ps1",
+    "build": "cd frontend && npm install && npm run build"
+  },
+  "keywords": ["usta-shop", "ecommerce", "telegram-mini-app"],
+  "license": "ISC"
+}

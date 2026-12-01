@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="uz">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/png" href="/favicon-64x64.png" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+    <link rel="manifest" href="/manifest.json" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#FDD001" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+    <meta name="apple-mobile-web-app-title" content="UstaShop" />
+    <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate" />
+    <meta http-equiv="Pragma" content="no-cache" />
+    <meta http-equiv="Expires" content="0" />
+    <title>UstaShop — Asbob-uskuna va Qurilish Do‘koni</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Manrope:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <style>
+      @keyframes brandPulse {
+        0% { transform: scale(0.96); opacity: 0.92; }
+        100% { transform: scale(1.03); opacity: 1; }
+      }
+      @keyframes brandBar {
+        0% { transform: translateX(-100%); }
+        100% { transform: translateX(250%); }
+      }
+    </style>
+  </head>
+  <body class="bg-white text-[#09090b] antialiased selection:bg-[#DC0201] selection:text-white dark:selection:bg-[#FDD001] dark:selection:text-black">
+    <div id="root">
+      <div style="position:fixed;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;background:#ffffff;z-index:99999;">
+        <img src="/ustashop-logo.png" alt="UstaShop" style="height:84px;width:84px;object-fit:contain;animation:brandPulse 1.4s ease-in-out infinite alternate;" />
+        <div style="width:130px;height:4px;background:#fef08a;border-radius:99px;overflow:hidden;margin-top:20px;">
+          <div style="width:45%;height:100%;background:#dc0201;border-radius:99px;animation:brandBar 1.2s ease-in-out infinite alternate;"></div>
+        </div>
+      </div>
+    </div>
+    <script src="https://telegram.org/js/telegram-web-app.js"></script>
+    <script>
+      if (window.Telegram && window.Telegram.WebApp) {
+        window.Telegram.WebApp.ready();
+        window.Telegram.WebApp.expand();
+      }
+    </script>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
