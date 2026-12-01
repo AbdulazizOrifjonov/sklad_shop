@@ -24,6 +24,8 @@ node_modules/
 dist/
 dist-ssr/
 build/
+.cloudflare/
+*/.cloudflare/
 
 # Environment files
 .env
